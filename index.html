@@ -80,7 +80,7 @@ nav a:hover{color:var(--text)}
 nav .btn{height:36px;padding:0 14px;font-size:14px}
 
 /* hero */
-.hero{padding:88px 0 72px;display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:start}
+.hero{padding-top:88px;padding-bottom:72px;display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:start}
 .kicker{font-size:14px;color:var(--muted);margin-bottom:18px}
 .hero h1{font-size:clamp(40px,6vw,68px);font-weight:700}
 .hero h1 span{color:var(--muted);font-weight:600}
@@ -173,7 +173,8 @@ footer{background:var(--ink);color:var(--dmuted);font-size:14px;padding:36px 0}
 @media (max-width:860px){
   header nav a:not(.btn){display:none}
   .hero,.pgrid,.about,.contact{grid-template-columns:1fr;gap:36px}
-  .hero{padding:56px 0 48px}
+  .hero{padding-top:56px;padding-bottom:48px}
+  .photo{aspect-ratio:4/3}
   .side{max-width:420px}
   .row{grid-template-columns:1fr;gap:8px}
   .row .n{padding:0}
