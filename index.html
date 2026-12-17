@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdelatif Meddour (Toto) · Développeur à Batna · TotoDev</title>
-<meta name="claude:search" content="Personal developer website and portfolio for Abdelatif Meddour (Toto), founder of TotoDev in Batna, Algeria. Lists his ERP, point-of-sale and website projects, presents the TotoDev Dealer ERP with prices, and gives WhatsApp, phone and email contact. Warm off-white page with a dark product band and one orange accent, in French with an English summary, plus privacy and terms pages.">
-<meta name="description" content="Abdelatif Meddour, dit Toto, développeur à Batna (Algérie). TotoDev conçoit des ERP, caisses et sites sur mesure pour les showrooms automobiles et les commerces algériens.">
+<meta name="claude:search" content="Personal developer website and portfolio for Abdelatif Meddour (Toto), founder of TotoDev in Batna, Algeria. Shows his career in car sales and software, the ERP, point-of-sale and website projects he built, the TotoDev Dealer ERP with prices and a demo video, and WhatsApp, phone and email contact. Warm off-white page with a dark product band, one orange accent and quiet scroll motion, in French with an English summary, plus privacy and terms pages.">
+<meta name="description" content="Abdelatif Meddour, dit Toto, développeur à Batna (Algérie) et responsable commercial chez Ziane Auto. TotoDev conçoit des ERP, caisses et sites sur mesure pour les showrooms automobiles et les commerces algériens.">
 <meta name="author" content="Abdelatif Meddour">
 <link rel="canonical" href="https://yaszued.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Abdelatif Meddour (Toto) · TotoDev">
 <meta property="og:description" content="Développeur à Batna. ERP, caisses et sites sur mesure pour les showrooms automobiles et les commerces en Algérie.">
 <meta property="og:url" content="https://yaszued.github.io/">
+<meta property="og:image" content="https://yaszued.github.io/abdelatif-meddour.jpg">
 <meta property="profile:first_name" content="Abdelatif">
 <meta property="profile:last_name" content="Meddour">
-<meta property="og:image" content="https://yaszued.github.io/abdelatif-meddour.jpg">
 <meta name="theme-color" content="#111418">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='24' fill='%23111418'/%3E%3Cpath d='M32 38 H88 M60 38 V86' stroke='%23F6F4EF' stroke-width='13' stroke-linecap='round' fill='none'/%3E%3Crect x='76' y='72' width='16' height='16' rx='3' fill='%23E8590C'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,17 +28,18 @@
       "@type": "Person",
       "@id": "https://yaszued.github.io/#abdelatif",
       "name": "Abdelatif Meddour",
-      "alternateName": ["Toto", "Toto Meddour", "Abdellatif Meddour"],
-      "jobTitle": "Développeur de logiciels sur mesure",
+      "alternateName": ["Toto", "Toto Meddour", "Abdellatif Meddour", "عبد اللطيف مدور"],
+      "jobTitle": ["Fondateur et développeur, TotoDev", "Responsable commercial, Ziane Auto"],
       "url": "https://yaszued.github.io/",
+      "image": "https://yaszued.github.io/abdelatif-meddour.jpg",
       "email": "mailto:abdelatifmeddour@gmail.com",
       "telephone": "+213790572946",
       "address": {"@type": "PostalAddress", "addressLocality": "Batna", "addressCountry": "DZ"},
-      "worksFor": {"@id": "https://yaszued.github.io/#totodev"},
-      "knowsAbout": ["ERP", "Logiciel de gestion automobile", "Caisse enregistreuse", "Next.js", "PostgreSQL", "Marketing des services"],
+      "worksFor": [{"@id": "https://yaszued.github.io/#totodev"}, {"@type": "Organization", "name": "Ziane Auto"}],
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Université de Batna"},
+      "knowsAbout": ["ERP", "Logiciel de gestion automobile", "Caisse enregistreuse", "Vente automobile", "Next.js", "PostgreSQL", "Marketing des services"],
       "knowsLanguage": ["ar", "fr", "en"],
-      "image": "https://yaszued.github.io/abdelatif-meddour.jpg",
-      "sameAs": ["https://www.linkedin.com/in/abdelatifmeddour/", "https://github.com/YasZued"]
+      "sameAs": ["https://www.linkedin.com/in/abdelatifmeddour/", "https://github.com/YasZued", "https://himalayas.app/@abdelatifmeddour"]
     },
     {
       "@type": "Organization",
@@ -54,307 +55,381 @@
 </script>
 <style>
 :root{
-  --ink:#111418; --page:#F6F4EF; --text:#17181B; --muted:#5F6068; --line:#DEDBD3;
+  --ink:#111418; --page:#F6F4EF; --text:#17181B; --muted:#5F6068; --line:#DEDBD3; --card:#fff;
   --accent:#E8590C; --accent-h:#C2410C; --tint:#FCDCC7;
   --dark:#09090B; --dtext:#E7E7E4; --dmuted:#A1A1A6; --dline:#26262B;
+  --ease:cubic-bezier(.2,.7,.2,1);
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font:400 16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--page);-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--page);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;line-height:1.1}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:24px}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;line-height:1.08}
 .num{font-variant-numeric:tabular-nums}
-
-/* header */
-header{position:sticky;top:0;z-index:5;background:rgba(246,244,239,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 15px Inter}
-.brand svg{width:30px;height:30px}
-nav{display:flex;gap:24px;align-items:center}
-nav a{text-decoration:none;font-size:14px;color:var(--muted)}
-nav a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:6px;font:500 15px Inter;text-decoration:none;border:1px solid transparent;transition:background .18s ease-out,border-color .18s ease-out}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:6px;font:500 15px Inter;text-decoration:none;border:1px solid transparent;transition:background .18s var(--ease),border-color .18s var(--ease),transform .18s var(--ease)}
+.btn:active{transform:translateY(1px)}
 .btn-main{background:var(--accent);color:#fff}
 .btn-main:hover{background:var(--accent-h)}
-.btn-line{border-color:var(--line);color:var(--text);background:#fff}
+.btn-line{border-color:var(--line);color:var(--text);background:var(--card)}
 .btn-line:hover{border-color:#B9B5AB}
-nav .btn{height:36px;padding:0 14px;font-size:14px}
-
-/* hero */
-.hero{padding-top:88px;padding-bottom:72px;display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:start}
-.kicker{font-size:14px;color:var(--muted);margin-bottom:18px}
-.hero h1{font-size:clamp(40px,6vw,68px);font-weight:700}
-.hero h1 span{color:var(--muted);font-weight:600}
-.hero p.lead{font-size:19px;max-width:560px;margin:24px 0 32px;color:#2C2D31}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
-.photo{aspect-ratio:4/5;border-radius:12px;background:var(--ink);color:var(--dmuted);display:grid;place-items:center;text-align:center;font-size:13px;margin-bottom:16px;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
-.facts{list-style:none;font-size:14px}
-.facts li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid var(--line)}
-.facts li:first-child{border-top:0}
-.facts span:first-child{color:var(--muted)}
-.facts span:last-child{text-align:right;font-weight:500}
-
-/* sections */
-section{padding:80px 0;border-top:1px solid var(--line)}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
-.head h2{font-size:clamp(28px,3.6vw,40px)}
-.head p{color:var(--muted);max-width:420px;font-size:15px}
-
-/* projects index */
-.proj{border-top:1px solid var(--text)}
-.row{display:grid;grid-template-columns:56px 1.2fr 1.6fr 150px;gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
-.row .n{color:var(--muted);font-size:14px;padding-top:4px}
-.row h3{font-size:22px}
-.row .client{font-size:14px;color:var(--muted);margin-top:4px}
-.row p{font-size:15px;color:#2C2D31}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.tag{font-size:12px;padding:3px 8px;border:1px solid var(--line);border-radius:4px;color:var(--muted);background:#fff}
-.state{font-size:13px;text-align:right;padding-top:4px}
-.state b{display:block;font-weight:600}
-.state a{color:var(--accent-h)}
-.dot{display:inline-block;width:7px;height:7px;border-radius:2px;margin-right:6px;vertical-align:1px;background:#71717A}
-.dot.live{background:var(--accent)}
-
-/* product (dark) */
-.product{background:var(--dark);color:var(--dtext);border-top:0}
-.product .head p{color:var(--dmuted)}
-.pgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
-.mods{list-style:none;border-top:1px solid var(--dline)}
-.mods li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--dline);font-size:15px}
-.mods li b{font-weight:500;color:#fff}
-.mods li span{color:var(--dmuted)}
-.price{border:1px solid var(--dline);border-radius:12px;padding:24px;background:#111114}
-.price + .price{margin-top:14px}
-.price h3{font-size:18px;color:#fff;margin-bottom:6px}
-.price .amt{font:700 30px "Inter Tight",sans-serif;letter-spacing:-.02em;color:#fff}
-.price .amt small{font:400 14px Inter;color:var(--dmuted);letter-spacing:0}
-.price p{color:var(--dmuted);font-size:14px;margin-top:6px}
-.product .btn-line{background:transparent;color:var(--dtext);border-color:var(--dline)}
-.product .btn-line:hover{border-color:#4A4A52}
-
-/* about */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.about p{margin-bottom:16px;font-size:17px}
-.en{font-size:15px;color:var(--muted);border-left:0;padding-top:20px;border-top:1px solid var(--line)}
-.en h3{font-size:16px;color:var(--text);margin-bottom:8px;letter-spacing:-.01em}
-.stack{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.stack div{background:#fff;padding:18px}
-.stack b{display:block;font-weight:600;font-size:15px}
-.stack span{color:var(--muted);font-size:14px}
-
-/* contact */
-.contact{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
-.contact h2{font-size:clamp(30px,4vw,46px)}
-.contact p{color:var(--muted);margin:14px 0 0;font-size:17px}
-.lines a{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:17px}
-.lines a:first-child{border-top:1px solid var(--line)}
-.lines a span{color:var(--muted);font-size:14px}
-.lines a:hover b{color:var(--accent-h)}
-.lines b{font-weight:500}
-
-/* legal pages */
-.legal{display:none;padding:72px 0;max-width:720px}
-.legal h1{font-size:40px;margin-bottom:8px}
-.legal .upd{color:var(--muted);font-size:14px;margin-bottom:32px}
-.legal h2{font-size:20px;margin:28px 0 8px;letter-spacing:-.01em}
-.legal p,.legal li{font-size:16px;margin-bottom:10px}
-.legal ul{padding-left:20px}
-body.show-legal main.home{display:none}
-:target.legal{display:block}
-
-/* footer */
-footer{background:var(--ink);color:var(--dmuted);font-size:14px;padding:36px 0}
-.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
-.foot .brand{color:var(--dtext)}
-.foot nav a{color:var(--dmuted)}
-.foot nav a:hover{color:#fff}
-
-@media (max-width:860px){
-  header nav a:not(.btn){display:none}
-  .hero,.pgrid,.about,.contact{grid-template-columns:1fr;gap:36px}
-  .hero{padding-top:56px;padding-bottom:48px}
-  .photo{aspect-ratio:4/3}
-  .side{max-width:420px}
-  .row{grid-template-columns:1fr;gap:8px}
-  .row .n{padding:0}
-  .state{text-align:left}
-  .mods li{grid-template-columns:1fr;gap:2px}
-  .head{flex-direction:column;align-items:start}
-  section{padding:56px 0}
-}
+.btn svg{width:16px;height:16px}
+/* reveal: only when JS is on and motion is allowed */
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<header>
+<style>
+header{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.9);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+header.scrolled{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(17,20,24,.35)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 15px Inter}
+.brand svg{width:30px;height:30px;flex:none}
+.top-nav{display:flex;gap:4px;align-items:center}
+.top-nav a:not(.btn){text-decoration:none;font-size:14px;color:var(--muted);padding:8px 12px;border-radius:6px;transition:color .15s,background .15s}
+.top-nav a:not(.btn):hover{color:var(--text);background:rgba(17,20,24,.05)}
+.top-nav a.on{color:var(--text)}
+.top-nav .btn{min-height:38px;padding:0 14px;font-size:14px;margin-left:8px}
+@media (max-width:860px){.top-nav a:not(.btn){display:none}}
+</style>
+<header id="hdr">
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="TotoDev, accueil">
       <svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="24" fill="#111418"/><path d="M32 38 H88 M60 38 V86" stroke="#F6F4EF" stroke-width="13" stroke-linecap="round" fill="none"/><rect x="76" y="72" width="16" height="16" rx="3" fill="#E8590C"/></svg>
       TotoDev
     </a>
-    <nav>
+    <nav class="top-nav" aria-label="Navigation">
+      <a href="#parcours">Parcours</a>
       <a href="#projets">Projets</a>
       <a href="#dealer-erp">Dealer ERP</a>
-      <a href="#a-propos">À propos</a>
+      <a href="#contact">Contact</a>
       <a class="btn btn-main" href="https://wa.me/213790572946">WhatsApp</a>
     </nav>
   </div>
 </header>
 
 <main class="home" id="top">
-  <div class="wrap hero">
-    <div>
-      <p class="kicker">Développeur à Batna, Algérie · fondateur de TotoDev</p>
-      <h1>Abdelatif Meddour<br><span>dit Toto.</span></h1>
-      <p class="lead">Je construis des logiciels de gestion sur mesure pour les showrooms automobiles et les commerces algériens : ventes, acomptes, VIN, conteneurs, caisse et documents.</p>
-      <div class="cta">
-        <a class="btn btn-main" href="https://wa.me/213790572946?text=Bonjour%20Toto%2C%20je%20vous%20contacte%20depuis%20totodev.com">Écrire sur WhatsApp</a>
-        <a class="btn btn-line" href="#projets">Voir les projets</a>
-      </div>
+
+<style>
+.hero{padding-block:72px 56px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.85fr);gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);margin-bottom:20px}
+.kicker i{width:8px;height:8px;border-radius:2px;background:var(--accent)}
+.hero h1{font-size:clamp(42px,6.4vw,76px);font-weight:700}
+.hero h1 span{display:block;color:var(--muted);font-weight:600}
+.lead{font-size:clamp(17px,1.6vw,19px);max-width:560px;margin:24px 0 32px;color:#2C2D31}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.portrait{position:relative}
+.portrait figure{aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--ink)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:40% 30%;display:block;transition:transform .6s var(--ease)}
+.portrait:hover img{transform:scale(1.02)}
+.badge{position:absolute;left:-20px;bottom:24px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;box-shadow:0 18px 40px -24px rgba(17,20,24,.45);font-size:13px;line-height:1.35}
+.badge b{display:block;font:600 14px Inter;color:var(--text)}
+.badge span{color:var(--muted)}
+.badge i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#2F9E44;margin-right:6px;vertical-align:1px}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:40px;padding-block:48px 40px}.portrait{max-width:420px}.portrait figure{aspect-ratio:1}.badge{left:12px;bottom:12px}}
+</style>
+<div class="wrap hero">
+  <div>
+    <p class="kicker rv"><i></i>Batna, Algérie · TotoDev</p>
+    <h1 class="rv">Abdelatif Meddour <span>dit Toto.</span></h1>
+    <p class="lead rv">Responsable commercial chez Ziane Auto le jour, développeur le reste du temps. Je construis les logiciels que j'aurais voulu avoir derrière le comptoir : ventes, acomptes, VIN, conteneurs, caisse et documents.</p>
+    <div class="cta rv">
+      <a class="btn btn-main" href="https://wa.me/213790572946?text=Bonjour%20Toto%2C%20je%20vous%20contacte%20depuis%20votre%20site">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>
+        Écrire sur WhatsApp</a>
+      <a class="btn btn-line" href="#projets">Voir les projets</a>
     </div>
-    <aside class="side">
-      <div class="photo" id="photo"><img src="abdelatif-meddour.jpg" alt="Abdelatif Meddour (Toto), fondateur de TotoDev" width="640" height="640"></div>
-      <ul class="facts">
-        <li><span>Basé à</span><span>Batna, Algérie</span></li>
-        <li><span>Métier</span><span>ERP, caisses, sites web</span></li>
-        <li><span>Secteur</span><span>Automobile, commerce</span></li>
-        <li><span>Langues</span><span>Arabe, français, anglais</span></li>
-      </ul>
-    </aside>
   </div>
+  <div class="portrait rv">
+    <figure><img src="abdelatif-meddour.jpg" alt="Abdelatif Meddour (Toto), fondateur de TotoDev" width="640" height="640"></figure>
+    <div class="badge"><b><i></i>Ziane Motors ERP</b><span>en service depuis septembre 2026</span></div>
+  </div>
+</div>
 
-  <section id="projets">
-    <div class="wrap">
-      <div class="head">
-        <h2>Ce que j'ai construit</h2>
-        <p>Des systèmes utilisés chaque jour par des équipes de vente, des caissiers et des transitaires.</p>
-      </div>
-      <div class="proj">
-        <article class="row">
-          <div class="n num">01</div>
-          <div><h3>ERP Ziane Motors</h3><div class="client">Ziane Motors, showrooms automobiles</div></div>
-          <div>
-            <p>Gestion complète de l'importation et de la vente : commandes avec acompte, attribution des VIN, départ des conteneurs, caisse journalière, avis de paiement, contrats et factures en français, arabe et anglais.</p>
-            <div class="tags"><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">6 rôles</span><span class="tag">FR / AR / EN</span></div>
-          </div>
-          <div class="state"><b><i class="dot live"></i>En service</b>depuis septembre 2026</div>
-        </article>
-        <article class="row">
-          <div class="n num">02</div>
-          <div><h3>Site zianemotors.net</h3><div class="client">Ziane Motors</div></div>
-          <div>
-            <p>Site public relié à l'ERP : modèles, offres, simulateur de paiement, comparateur et contact direct de chaque showroom. Géré par l'équipe depuis l'ERP.</p>
-            <div class="tags"><span class="tag">Site web</span><span class="tag">Connecté à l'ERP</span></div>
-          </div>
-          <div class="state"><b><i class="dot"></i>En construction</b><a href="https://www.zianemotors.net">zianemotors.net</a></div>
-        </article>
-        <article class="row">
-          <div class="n num">03</div>
-          <div><h3>ERP Ziane Auto</h3><div class="client">Ziane Auto, showroom automobile</div></div>
-          <div>
-            <p>ERP multi-showrooms avec interfaces admin, commercial et caisse, prix verrouillés par l'admin, suivi des BL et conteneurs en direct, et accès pour showrooms partenaires.</p>
-            <div class="tags"><span class="tag">Multi-showrooms</span><span class="tag">Suivi BL</span><span class="tag">Caisse</span></div>
-          </div>
-          <div class="state"><b><i class="dot live"></i>En service</b>2026</div>
-        </article>
-        <article class="row">
-          <div class="n num">04</div>
-          <div><h3>Catalogue de prix Ziane Auto</h3><div class="client">Ziane Auto</div></div>
-          <div>
-            <p>Catalogue mobile partagé sur WhatsApp : filtre par marque, recherche, prix neuf et moins de 3 ans avec dédouanement et coût total.</p>
-            <div class="tags"><span class="tag">React</span><span class="tag">Mobile</span></div>
-          </div>
-          <div class="state"><b><i class="dot live"></i>En service</b>2026</div>
-        </article>
-        <article class="row">
-          <div class="n num">05</div>
-          <div><h3>Ziane Accessories</h3><div class="client">Boutiques de bijoux fantaisie</div></div>
-          <div>
-            <p>Caisse et stock pour plusieurs boutiques : étiquettes QR, lecture code-barres, transferts entre boutiques, vente hors ligne, fidélité, avoirs et commandes en ligne.</p>
-            <div class="tags"><span class="tag">Point de vente</span><span class="tag">Hors ligne</span><span class="tag">FR / AR / EN</span></div>
-          </div>
-          <div class="state"><b><i class="dot"></i>Finalisation</b>2026</div>
-        </article>
-      </div>
+<style>
+.stats{border-block:1px solid var(--line);background:var(--card)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:28px 24px 26px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font:700 clamp(30px,3.4vw,44px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em}
+.stat b em{font-style:normal;color:var(--accent)}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--muted)}
+@media (max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:22px 16px}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<div class="stats">
+  <div class="wrap">
+    <div class="stat rv"><b class="num"><span data-count="350">350</span><em>+</em></b><span>véhicules vendus en showroom</span></div>
+    <div class="stat rv"><b class="num" data-count="4">4</b><span>systèmes livrés pour de vrais commerces</span></div>
+    <div class="stat rv"><b class="num" data-count="3">3</b><span>langues dans chaque document : FR, AR, EN</span></div>
+    <div class="stat rv"><b class="num">MSc</b><span>marketing des services</span></div>
+  </div>
+</div>
+
+<style>
+section{padding-block:88px;border-top:1px solid var(--line)}
+.stats + section{border-top:0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px}
+.head h2{font-size:clamp(30px,3.8vw,44px)}
+.head p{color:var(--muted);max-width:440px;font-size:15px}
+@media (max-width:860px){section{padding-block:60px}.head{flex-direction:column;align-items:start}}
+.tl{list-style:none;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:0 0 32px 36px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:4px;background:var(--page);border:2px solid #B9B5AB}
+.tl li.now::before{border-color:var(--accent);background:var(--accent)}
+.tl .when{font-size:14px;color:var(--muted);padding-top:2px}
+.tl h3{font-size:20px;letter-spacing:-.015em}
+.tl .org{font-size:14px;color:var(--muted);margin:2px 0 8px}
+.tl p{font-size:15px;color:#2C2D31;max-width:620px}
+.tl .fig{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;color:var(--accent-h);background:var(--tint);padding:3px 8px;border-radius:4px}
+@media (max-width:700px){.tl li{grid-template-columns:1fr;gap:4px}}
+</style>
+<section id="parcours">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Parcours</h2>
+      <p>Du terrain commercial au logiciel : chaque système que j'écris vient d'un problème vu au comptoir.</p>
     </div>
-  </section>
+    <ol class="tl">
+      <li class="now rv">
+        <div class="when">2026 · aujourd'hui</div>
+        <div><h3>Fondateur et développeur</h3><div class="org">TotoDev, Batna</div>
+        <p>ERP, caisses et sites sur mesure pour les showrooms et les commerces. Je conçois, je développe, je déploie et je forme les équipes.</p></div>
+      </li>
+      <li class="now rv">
+        <div class="when">2026 · aujourd'hui</div>
+        <div><h3>Responsable commercial</h3><div class="org">Ziane Auto, showroom automobile</div>
+        <p>Je dirige les ventes et une partie du marketing du showroom : clients, commandes, suivi des véhicules importés et équipe commerciale. J'ai aussi construit l'ERP que l'équipe utilise.</p>
+        <span class="fig num">150+ ventes</span></div>
+      </li>
+      <li class="rv">
+        <div class="when">2025 · 2026</div>
+        <div><h3>Commercial automobile</h3><div class="org">Importateur de véhicules, Algérie</div>
+        <p>Vente de véhicules importés, souvent en précommande alors que la voiture était encore en route depuis la Chine. Suivi CRM, relances et négociation.</p>
+        <span class="fig num">200+ ventes en 8 mois</span></div>
+      </li>
+      <li class="rv">
+        <div class="when">2019 · 2025</div>
+        <div><h3>Ventes et opérations</h3><div class="org">Entreprise familiale de matériel agricole</div>
+        <p>Vente de machines, pièces et moteurs, négociation avec les fournisseurs et suivi des clients fidèles.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
 
-  <section class="product" id="dealer-erp">
-    <div class="wrap">
-      <div class="head">
-        <h2>TotoDev Dealer ERP</h2>
-        <p>L'ERP né chez Ziane Motors, proposé aux showrooms de toute l'Algérie. Installé, configuré et suivi par moi.</p>
-      </div>
-      <div class="pgrid">
-        <ul class="mods">
-          <li><b>Ventes</b><span>Commande, recherche, vente en mer, vente directe, acomptes minimum.</span></li>
-          <li><b>Véhicules</b><span>VIN, conteneurs, étapes de la Chine au showroom, échange de VIN avec avenant.</span></li>
-          <li><b>Caisse</b><span>Sessions journalières, fond de caisse, encaissements, remboursements tracés.</span></li>
-          <li><b>Documents</b><span>Contrat, factures, bon de livraison, en FR, AR et EN, prêts à imprimer.</span></li>
-          <li><b>Douane</b><span>Espace transitaire, avis de paiement, dossiers scannés par client.</span></li>
-          <li><b>Contrôle</b><span>Rôles, journal d'audit, sauvegardes chiffrées chaque nuit.</span></li>
-        </ul>
+<style>
+.proj{border-top:1px solid var(--text)}
+.row{display:grid;grid-template-columns:56px minmax(0,1.15fr) minmax(0,1.6fr) 150px;gap:24px;padding:28px 12px;margin-inline:-12px;border-bottom:1px solid var(--line);align-items:start;border-radius:8px;transition:background .2s var(--ease)}
+.row:hover{background:var(--card)}
+.row .n{color:var(--muted);font-size:14px;padding-top:4px;transition:color .2s}
+.row:hover .n{color:var(--accent)}
+.row h3{font-size:22px}
+.row .client{font-size:14px;color:var(--muted);margin-top:4px}
+.row p{font-size:15px;color:#2C2D31}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{font-size:12px;padding:3px 8px;border:1px solid var(--line);border-radius:4px;color:var(--muted);background:var(--card)}
+.state{font-size:13px;text-align:right;padding-top:4px}
+.state b{display:block;font-weight:600}
+.state a{color:var(--accent-h);text-underline-offset:3px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:2px;margin-right:6px;vertical-align:1px;background:#71717A}
+.dot.live{background:#2F9E44}
+@media (max-width:860px){.row{grid-template-columns:1fr;gap:8px;margin-inline:0;padding-inline:0}.row:hover{background:none}.state{text-align:left}}
+</style>
+<section id="projets">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Ce que j'ai construit</h2>
+      <p>Des systèmes utilisés chaque jour par des vendeurs, des caissiers et des transitaires.</p>
+    </div>
+    <div class="proj">
+      <article class="row rv">
+        <div class="n num">01</div>
+        <div><h3>ERP Ziane Motors</h3><div class="client">Ziane Motors, showrooms automobiles</div></div>
         <div>
-          <div class="price">
-            <h3>Achat</h3>
-            <div class="amt num">650 000 DA <small>premier showroom</small></div>
-            <p>150 000 DA par showroom supplémentaire.</p>
-          </div>
-          <div class="price">
-            <h3>Abonnement</h3>
-            <div class="amt num">25 000 DA <small>/ mois</small></div>
-            <p>120 000 DA de mise en place, engagement de 12 mois.</p>
-          </div>
-          <div class="cta" style="margin-top:20px">
-            <a class="btn btn-main" href="https://wa.me/213790572946?text=Bonjour%2C%20je%20veux%20une%20d%C3%A9mo%20du%20TotoDev%20Dealer%20ERP">Demander une démo</a>
-          </div>
+          <p>Importation et vente de bout en bout : commandes avec acompte, attribution des VIN, départ des conteneurs, caisse journalière, avis de paiement, contrats et factures en français, arabe et anglais.</p>
+          <div class="tags"><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">6 rôles</span><span class="tag">FR / AR / EN</span></div>
+        </div>
+        <div class="state"><b><i class="dot live"></i>En service</b>depuis septembre 2026</div>
+      </article>
+      <article class="row rv">
+        <div class="n num">02</div>
+        <div><h3>ERP Ziane Auto</h3><div class="client">Ziane Auto, showroom automobile</div></div>
+        <div>
+          <p>ERP multi-showrooms avec interfaces admin, commercial et caisse, prix verrouillés par l'admin, suivi des BL et conteneurs en direct, et accès pour les showrooms partenaires.</p>
+          <div class="tags"><span class="tag">Multi-showrooms</span><span class="tag">Suivi BL</span><span class="tag">Caisse</span></div>
+        </div>
+        <div class="state"><b><i class="dot live"></i>En service</b>2026</div>
+      </article>
+      <article class="row rv">
+        <div class="n num">03</div>
+        <div><h3>Site zianemotors.net</h3><div class="client">Ziane Motors</div></div>
+        <div>
+          <p>Site public relié à l'ERP : modèles, offres, simulateur de paiement, comparateur et contact direct de chaque showroom, géré par l'équipe depuis l'ERP.</p>
+          <div class="tags"><span class="tag">Site web</span><span class="tag">Connecté à l'ERP</span></div>
+        </div>
+        <div class="state"><b><i class="dot"></i>En construction</b><a href="https://www.zianemotors.net">zianemotors.net</a></div>
+      </article>
+      <article class="row rv">
+        <div class="n num">04</div>
+        <div><h3>Ziane Accessories</h3><div class="client">Boutiques de bijoux fantaisie</div></div>
+        <div>
+          <p>Caisse et stock pour plusieurs boutiques : étiquettes QR, lecture code-barres, transferts, vente hors ligne, fidélité, avoirs et commandes en ligne.</p>
+          <div class="tags"><span class="tag">Point de vente</span><span class="tag">Hors ligne</span><span class="tag">FR / AR / EN</span></div>
+        </div>
+        <div class="state"><b><i class="dot"></i>Finalisation</b>2026</div>
+      </article>
+      <article class="row rv">
+        <div class="n num">05</div>
+        <div><h3>Catalogue de prix Ziane Auto</h3><div class="client">Ziane Auto</div></div>
+        <div>
+          <p>Catalogue mobile partagé sur WhatsApp : filtre par marque, recherche, prix neuf et moins de 3 ans avec dédouanement et coût total.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Mobile</span></div>
+        </div>
+        <div class="state"><b><i class="dot live"></i>En service</b>2026</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.product{background:var(--dark);color:var(--dtext);border-top:0}
+.product .head p{color:var(--dmuted)}
+.pgrid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) minmax(0,.9fr);gap:40px;align-items:start}
+.pgrid.novid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.phone{border:1px solid var(--dline);border-radius:22px;padding:8px;background:#111114;position:sticky;top:96px}
+.phone video{display:block;width:100%;aspect-ratio:9/16;border-radius:16px;background:#000;object-fit:cover}
+.phone figcaption{font-size:13px;color:var(--dmuted);padding:10px 6px 4px}
+.mods{list-style:none;border-top:1px solid var(--dline)}
+.mods li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--dline);font-size:15px;transition:padding .2s var(--ease)}
+.mods li:hover{padding-left:6px}
+.mods li b{font-weight:500;color:#fff}
+.mods li span{color:var(--dmuted)}
+.price{border:1px solid var(--dline);border-radius:12px;padding:24px;background:#111114;transition:border-color .2s}
+.price:hover{border-color:#3A3A42}
+.price + .price{margin-top:14px}
+.price h3{font-size:17px;color:#fff;margin-bottom:6px}
+.price .amt{font:700 30px "Inter Tight",sans-serif;letter-spacing:-.02em;color:#fff}
+.price .amt small{font:400 14px Inter;color:var(--dmuted);letter-spacing:0}
+.price p{color:var(--dmuted);font-size:14px;margin-top:6px}
+@media (max-width:1000px){.pgrid,.pgrid.novid{grid-template-columns:1fr}.phone{position:static;max-width:320px}.mods li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="product" id="dealer-erp">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>TotoDev Dealer ERP</h2>
+      <p>L'ERP né chez Ziane Motors, proposé aux showrooms de toute l'Algérie. Installé, configuré et suivi par moi.</p>
+    </div>
+    <div class="pgrid" id="pgrid">
+      <figure class="phone rv" id="vidbox">
+        <video id="demo" src="totodev-dealer-erp.mp4" controls playsinline muted preload="metadata" aria-label="Vidéo de démonstration du TotoDev Dealer ERP"></video>
+        <figcaption>Démo en 45 secondes, avec de vrais écrans.</figcaption>
+      </figure>
+      <ul class="mods rv">
+        <li><b>Ventes</b><span>Commande, recherche, vente en mer, vente directe, acomptes minimum.</span></li>
+        <li><b>Véhicules</b><span>VIN, conteneurs, étapes de la Chine au showroom, échange de VIN avec avenant.</span></li>
+        <li><b>Caisse</b><span>Sessions journalières, fond de caisse, encaissements, remboursements tracés.</span></li>
+        <li><b>Documents</b><span>Contrat, factures, bon de livraison en FR, AR et EN, prêts à imprimer.</span></li>
+        <li><b>Douane</b><span>Espace transitaire, avis de paiement, dossiers scannés par client.</span></li>
+        <li><b>Équipe</b><span>Discussion interne, messages vocaux liés au client ou à la voiture.</span></li>
+        <li><b>Contrôle</b><span>Rôles, journal d'audit, sauvegardes chiffrées chaque nuit.</span></li>
+      </ul>
+      <div class="rv">
+        <div class="price">
+          <h3>Achat</h3>
+          <div class="amt num">650 000 DA <small>1er showroom</small></div>
+          <p>150 000 DA par showroom supplémentaire.</p>
+        </div>
+        <div class="price">
+          <h3>Abonnement</h3>
+          <div class="amt num">25 000 DA <small>/ mois</small></div>
+          <p>120 000 DA de mise en place, engagement de 12 mois.</p>
+        </div>
+        <div class="cta" style="margin-top:20px">
+          <a class="btn btn-main" href="https://wa.me/213790572946?text=Bonjour%2C%20je%20veux%20une%20d%C3%A9mo%20du%20TotoDev%20Dealer%20ERP">Demander une démo</a>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="a-propos">
-    <div class="wrap about">
-      <div>
-        <div class="head" style="margin-bottom:24px"><h2>À propos</h2></div>
-        <p>Je m'appelle Abdelatif Meddour, tout le monde m'appelle Toto. Je vis à Batna.</p>
-        <p>Avant d'écrire du code, j'ai vendu des voitures : plus de 200 ventes dans l'importation automobile. Je connais l'acompte, le VIN qui tarde, le client qui rappelle pour son conteneur. C'est ce terrain que je mets dans mes logiciels.</p>
-        <p>J'ai un master en marketing des services, je gère aujourd'hui les ventes d'un showroom, et je travaille aussi dans l'entreprise familiale de matériel agricole. TotoDev, c'est mon activité de développement.</p>
-        <div class="en">
-          <h3>In English</h3>
-          Abdelatif Meddour (Toto) is a software developer based in Batna, Algeria, and the founder of TotoDev. He builds custom ERP, point-of-sale and web systems for car dealerships and retailers, drawing on a background in automotive sales and an MSc in services marketing.
-        </div>
-      </div>
-      <div class="stack">
-        <div><b>Applications web</b><span>Next.js, React, Express</span></div>
-        <div><b>Données</b><span>PostgreSQL, SQLite</span></div>
-        <div><b>Bureau</b><span>Electron, Python</span></div>
-        <div><b>Hébergement</b><span>Railway, Cloudflare</span></div>
-        <div><b>Documents</b><span>PDF en FR, AR, EN</span></div>
-        <div><b>Sécurité</b><span>Rôles, audit, sauvegardes</span></div>
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.about p{margin-bottom:16px;font-size:17px}
+.en{font-size:15px;color:var(--muted);padding-top:20px;border-top:1px solid var(--line)}
+.en h3{font-size:16px;color:var(--text);margin-bottom:8px;letter-spacing:-.01em}
+.stack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;align-self:start}
+.stack div{background:var(--card);padding:18px;transition:background .2s}
+.stack div:hover{background:#FBFAF7}
+.stack b{display:block;font-weight:600;font-size:15px}
+.stack span{color:var(--muted);font-size:14px}
+@media (max-width:860px){.about{grid-template-columns:1fr;gap:36px}}
+</style>
+<section id="a-propos">
+  <div class="wrap about">
+    <div class="rv">
+      <div class="head" style="margin-bottom:24px"><h2>À propos</h2></div>
+      <p>Je m'appelle Abdelatif Meddour, tout le monde m'appelle Toto. Je vis à Batna.</p>
+      <p>J'ai plus de 350 ventes de voitures derrière moi, aujourd'hui comme responsable commercial chez Ziane Auto. Je connais l'acompte, le VIN qui tarde, le client qui rappelle pour son conteneur. C'est ce terrain que je mets dans mes logiciels.</p>
+      <p>J'ai un master en marketing des services et je travaille aussi dans l'entreprise familiale de matériel agricole. TotoDev, c'est mon activité de développement.</p>
+      <div class="en">
+        <h3>In English</h3>
+        Abdelatif Meddour (Toto) is a software developer based in Batna, Algeria, the founder of TotoDev, and sales manager at the Ziane Auto car showroom, with 350+ vehicle sales. He builds custom ERP, point-of-sale and web systems for car dealerships and retailers, and holds an MSc in services marketing.
       </div>
     </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap contact">
-      <div>
-        <h2>Un projet pour votre showroom ou votre commerce ?</h2>
-        <p>Écrivez-moi, je vous montre un système en marche en 30 minutes.</p>
-      </div>
-      <div class="lines">
-        <a href="https://wa.me/213790572946"><b>WhatsApp</b><span class="num">+213 790 57 29 46</span></a>
-        <a href="tel:+213790572946"><b>Téléphone</b><span class="num">+213 790 57 29 46</span></a>
-        <a href="mailto:abdelatifmeddour@gmail.com"><b>E-mail</b><span>abdelatifmeddour@gmail.com</span></a>
-        <a href="https://www.linkedin.com/in/abdelatifmeddour/"><b>LinkedIn</b><span>in/abdelatifmeddour</span></a>
-      </div>
+    <div class="stack rv">
+      <div><b>Applications web</b><span>Next.js, React, Express</span></div>
+      <div><b>Données</b><span>PostgreSQL, SQLite</span></div>
+      <div><b>Bureau</b><span>Electron, Python</span></div>
+      <div><b>Hébergement</b><span>Railway, Cloudflare</span></div>
+      <div><b>Documents</b><span>PDF en FR, AR, EN</span></div>
+      <div><b>Sécurité</b><span>Rôles, audit, sauvegardes</span></div>
     </div>
-  </section>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact h2{font-size:clamp(30px,4vw,48px)}
+.contact p{color:var(--muted);margin-top:14px;font-size:17px}
+.lines a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-size:17px;transition:padding .2s var(--ease)}
+.lines a:first-child{border-top:1px solid var(--line)}
+.lines a:hover{padding-inline:10px 0}
+.lines a:hover b{color:var(--accent-h)}
+.lines span{color:var(--muted);font-size:14px;overflow-wrap:anywhere;text-align:right}
+.lines b{font-weight:500;transition:color .15s}
+@media (max-width:860px){.contact{grid-template-columns:1fr}}
+</style>
+<section id="contact">
+  <div class="wrap contact">
+    <div class="rv">
+      <h2>Un projet pour votre showroom ou votre commerce ?</h2>
+      <p>Écrivez-moi, je vous montre un système en marche en 30 minutes.</p>
+    </div>
+    <div class="lines rv">
+      <a href="https://wa.me/213790572946"><b>WhatsApp</b><span class="num">+213 790 57 29 46</span></a>
+      <a href="tel:+213790572946"><b>Téléphone</b><span class="num">+213 790 57 29 46</span></a>
+      <a href="mailto:abdelatifmeddour@gmail.com"><b>E-mail</b><span>abdelatifmeddour@gmail.com</span></a>
+      <a href="https://www.linkedin.com/in/abdelatifmeddour/"><b>LinkedIn</b><span>in/abdelatifmeddour</span></a>
+      <a href="https://github.com/YasZued"><b>GitHub</b><span>YasZued</span></a>
+    </div>
+  </div>
+</section>
 </main>
 
+<style>
+.legal{display:none;padding-block:72px;max-width:720px}
+.legal h1{font-size:40px;margin-bottom:8px}
+.legal .upd{color:var(--muted);font-size:14px;margin-bottom:32px}
+.legal h2{font-size:20px;margin:28px 0 8px;letter-spacing:-.01em}
+.legal p{font-size:16px;margin-bottom:10px}
+body.show-legal main.home{display:none}
+:target.legal{display:block}
+</style>
 <div class="wrap">
   <article class="legal" id="confidentialite">
     <h1>Politique de confidentialité</h1>
@@ -363,14 +438,13 @@ footer{background:var(--ink);color:var(--dmuted);font-size:14px;padding:36px 0}
     <p>Ce site est édité par Abdelatif Meddour (TotoDev), Batna, Algérie. Contact : abdelatifmeddour@gmail.com, +213 790 57 29 46.</p>
     <h2>Ce que le site collecte</h2>
     <p>Ce site ne contient aucun formulaire, aucun compte et aucun outil de mesure d'audience. Il ne dépose pas de cookie publicitaire.</p>
-    <p>Les polices de caractères sont chargées depuis Google Fonts. Votre navigateur envoie alors votre adresse IP à Google, comme pour toute page qui utilise ce service.</p>
+    <p>Les polices de caractères sont chargées depuis Google Fonts. Votre navigateur envoie alors votre adresse IP à Google, comme pour toute page qui utilise ce service. Le site est hébergé par GitHub Pages, qui enregistre les adresses IP des visiteurs pour la sécurité du service.</p>
     <h2>Quand vous me contactez</h2>
     <p>Si vous m'écrivez par WhatsApp, téléphone ou e-mail, j'utilise votre nom, votre numéro ou votre adresse uniquement pour vous répondre et préparer votre projet. Je ne les vends ni ne les cède à personne.</p>
     <h2>Vos droits</h2>
     <p>Conformément à la loi algérienne n° 18-07 relative à la protection des personnes physiques dans le traitement des données à caractère personnel, vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à l'adresse ci-dessus.</p>
     <p><a href="#top">Retour à l'accueil</a></p>
   </article>
-
   <article class="legal" id="conditions">
     <h1>Conditions d'utilisation</h1>
     <p class="upd">Dernière mise à jour : 17 décembre 2026</p>
@@ -388,13 +462,21 @@ footer{background:var(--ink);color:var(--dmuted);font-size:14px;padding:36px 0}
   </article>
 </div>
 
+<style>
+footer{background:var(--ink);color:var(--dmuted);font-size:14px;padding-block:36px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.foot .brand{color:var(--dtext)}
+.foot nav{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.foot nav a{color:var(--dmuted);text-decoration:none}
+.foot nav a:hover{color:#fff}
+</style>
 <footer>
   <div class="wrap foot">
     <a class="brand" href="#top">
       <svg viewBox="0 0 120 120" aria-hidden="true" style="width:24px;height:24px"><rect width="120" height="120" rx="24" fill="#26262B"/><path d="M32 38 H88 M60 38 V86" stroke="#F6F4EF" stroke-width="13" stroke-linecap="round" fill="none"/><rect x="76" y="72" width="16" height="16" rx="3" fill="#E8590C"/></svg>
       TotoDev · Abdelatif Meddour · Batna
     </a>
-    <nav>
+    <nav aria-label="Pied de page">
       <a href="#confidentialite">Confidentialité</a>
       <a href="#conditions">Conditions</a>
       <span class="num">© 2026</span>
@@ -403,14 +485,62 @@ footer{background:var(--ink);color:var(--dmuted);font-size:14px;padding:36px 0}
 </footer>
 
 <script>
-  // Affiche une page légale seule quand son ancre est visée.
-  function route(){
-    var h = location.hash.slice(1);
-    var legal = h === 'confidentialite' || h === 'conditions';
+{
+  const root = document.documentElement;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!still && 'IntersectionObserver' in window) root.classList.add('js');
+
+  // Legal pages: show one alone when its anchor is targeted.
+  const route = () => {
+    const h = location.hash.slice(1);
+    const legal = h === 'confidentialite' || h === 'conditions';
     document.body.classList.toggle('show-legal', legal);
-    if (legal) window.scrollTo(0, 0);
-  }
+    if (legal) scrollTo(0, 0);
+  };
   addEventListener('hashchange', route); route();
+
+  // Header line once the page scrolls.
+  const hdr = document.getElementById('hdr');
+  const onScroll = () => hdr.classList.toggle('scrolled', scrollY > 8);
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+  // Reveal blocks as they enter the screen, with a short stagger.
+  if (root.classList.contains('js')) {
+    const revealer = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const sibs = [...e.target.parentElement.children].filter(c => c.classList.contains('rv'));
+      e.target.style.transitionDelay = Math.min(sibs.indexOf(e.target), 5) * 60 + 'ms';
+      e.target.classList.add('in'); revealer.unobserve(e.target);
+    }), {rootMargin: '0px 0px -8% 0px'});
+    document.querySelectorAll('.rv').forEach(el => revealer.observe(el));
+
+    // Count the key figures up once, when they appear.
+    const counter = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      counter.unobserve(e.target);
+      const end = +e.target.dataset.count, t0 = performance.now(), d = 900;
+      const step = t => { const p = Math.min((t - t0) / d, 1); e.target.textContent = Math.round(end * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    }), {threshold: .6});
+    document.querySelectorAll('[data-count]').forEach(el => counter.observe(el));
+  }
+
+  // Active link in the top menu.
+  const links = [...document.querySelectorAll('.top-nav a[href^="#"]')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), {rootMargin: '-45% 0px -50% 0px'});
+  links.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
+
+  // The demo video: hide its slot if the file is not there yet; play only while visible.
+  const vid = document.getElementById('demo'), box = document.getElementById('vidbox'), grid = document.getElementById('pgrid');
+  const noVideo = () => { box.remove(); grid.classList.add('novid'); };
+  vid.addEventListener('error', noVideo);
+  if (vid.error) noVideo();
+  if (!still) new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) vid.play().catch(() => {}); else vid.pause();
+  }), {threshold: .5}).observe(vid);
+}
 </script>
 <!-- Built by TotoDev · Abdelatif Meddour -->
 </body>
