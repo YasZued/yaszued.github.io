@@ -156,13 +156,13 @@ header.scrolled{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(17,20,
 .stat{padding:28px 24px 26px;border-left:1px solid var(--line)}
 .stat:first-child{border-left:0;padding-left:0}
 .stat b{display:block;font:700 clamp(30px,3.4vw,44px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em}
-.stat b em{font-style:normal;color:var(--accent)}
+.stat b em,.stat b i{font-style:normal}.stat b em{color:var(--accent)}
 .stat span{display:block;margin-top:8px;font-size:14px;color:var(--muted)}
 @media (max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:22px 16px}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
 </style>
 <div class="stats">
   <div class="wrap">
-    <div class="stat rv"><b class="num"><span data-count="350">350</span><em>+</em></b><span>véhicules vendus en showroom</span></div>
+    <div class="stat rv"><b class="num"><i data-count="350">350</i><em>+</em></b><span>véhicules vendus en showroom</span></div>
     <div class="stat rv"><b class="num" data-count="4">4</b><span>systèmes livrés pour de vrais commerces</span></div>
     <div class="stat rv"><b class="num" data-count="3">3</b><span>langues dans chaque document : FR, AR, EN</span></div>
     <div class="stat rv"><b class="num">MSc</b><span>marketing des services</span></div>
