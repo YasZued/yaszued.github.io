@@ -489,7 +489,7 @@ footer{background:var(--ink);color:var(--dmuted);font-size:14px;padding-block:36
 <script>
 {
   const root = document.documentElement;
-  // TotoType keycap: presses with its click whenever something opens or moves.
+  // TotoType keycap: presses with its click when the page opens and when something is tapped (never while scrolling).
   const press = () => { if (window.TotoType) TotoType.press(); };
   document.addEventListener('click', e => { if (e.target.closest('a[href^="#"], .btn, button')) press(); });
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -511,12 +511,12 @@ footer{background:var(--ink);color:var(--dmuted);font-size:14px;padding-block:36
 
   // Reveal blocks as they enter the screen, with a short stagger.
   if (root.classList.contains('js')) {
-    const revealer = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) press(); es.forEach(e => {
+    const revealer = new IntersectionObserver(es => es.forEach(e => {
       if (!e.isIntersecting) return;
       const sibs = [...e.target.parentElement.children].filter(c => c.classList.contains('rv'));
       e.target.style.transitionDelay = Math.min(sibs.indexOf(e.target), 5) * 60 + 'ms';
       e.target.classList.add('in'); revealer.unobserve(e.target);
-    }); }, {rootMargin: '0px 0px -8% 0px'});
+    }), {rootMargin: '0px 0px -8% 0px'});
     document.querySelectorAll('.rv').forEach(el => revealer.observe(el));
 
     // Count the key figures up once, when they appear.

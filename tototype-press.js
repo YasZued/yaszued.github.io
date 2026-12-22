@@ -12,7 +12,7 @@
   var store = { get: function () { try { return localStorage.getItem('tototype-sound') !== 'off'; } catch (e) { return true; } },
                 set: function (on) { try { localStorage.setItem('tototype-sound', on ? 'on' : 'off'); } catch (e) {} } };
 
-  // ---- sound: mechanical switch (click down, thock at bottom, click back up)
+  // ---- sound: creamy mechanical keyboard (deep thock down, soft return up)
   var ac = null, unlocked = false;
   function ctx() {
     if (!ac) { var C = window.AudioContext || window.webkitAudioContext; if (!C) return null; ac = new C(); }
@@ -22,32 +22,33 @@
   ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) {
     addEventListener(ev, function () { unlocked = true; ctx(); }, { once: true, passive: true, capture: true });
   });
-  function noise(a, t, dur, freq, q, gain, out) {
-    var buf = a.createBuffer(1, Math.ceil(a.sampleRate * dur), a.sampleRate), d = buf.getChannelData(0);
-    for (var i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 4);
-    var s = a.createBufferSource(); s.buffer = buf;
-    var f = a.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = q;
-    var g = a.createGain(); g.gain.value = gain;
-    s.connect(f); f.connect(g); g.connect(out); s.start(t);
-  }
   function tone(a, t, f0, f1, dur, gain, type, out) {
     var o = a.createOscillator(); o.type = type; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + dur);
     var g = a.createGain(); g.gain.setValueAtTime(gain, t); g.gain.exponentialRampToValueAtTime(0.0008, t + dur);
     o.connect(g); g.connect(out); o.start(t); o.stop(t + dur + 0.01);
   }
+  // Creamy keyboard: a deep, rounded thock with the highs filtered off, then a soft return. Quiet by design.
+  function lp(a, t, dur, freq, gain, out, shape) {
+    var buf = a.createBuffer(1, Math.ceil(a.sampleRate * dur), a.sampleRate), d = buf.getChannelData(0);
+    for (var i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, shape || 3);
+    var s = a.createBufferSource(); s.buffer = buf;
+    var f = a.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = freq; f.Q.value = 0.7;
+    var g = a.createGain(); g.gain.value = gain;
+    s.connect(f); f.connect(g); g.connect(out); s.start(t);
+  }
   function click(upDelay) {
     if (!store.get() || !unlocked) return;
     var a = ctx(); if (!a) return;
-    var out = a.createDynamicsCompressor(); out.threshold.value = -14; out.ratio.value = 4; out.connect(a.destination);
-    var master = a.createGain(); master.gain.value = 1.5; master.connect(out);
+    var master = a.createGain(); master.gain.value = 0.4;
+    var warm = a.createBiquadFilter(); warm.type = 'lowpass'; warm.frequency.value = 3000; warm.Q.value = 0.5;
+    master.connect(warm); warm.connect(a.destination);
     var t = a.currentTime + 0.005;
-    noise(a, t, 0.012, 5200, 2.5, 1.1, master);          // switch leaf snaps
-    tone(a, t, 2600, 1900, 0.018, 0.12, 'square', master); // spring tick
-    noise(a, t + 0.012, 0.03, 1400, 0.9, 0.9, master);    // keycap hits the plate
-    tone(a, t + 0.012, 160, 70, 0.07, 0.9, 'sine', master); // thock body
+    lp(a, t, 0.028, 1700, 0.55, master, 3);               // keycap meets the plate, muffled
+    tone(a, t, 210, 95, 0.075, 0.55, 'sine', master);      // the thock: deep, rounded body
+    tone(a, t + 0.004, 520, 380, 0.03, 0.12, 'triangle', master); // a little wood in it
     var u = t + (upDelay || 0.15);
-    noise(a, u, 0.01, 3800, 2, 0.55, master);              // returns, lighter click
-    tone(a, u, 120, 80, 0.035, 0.3, 'sine', master);
+    lp(a, u, 0.018, 1300, 0.22, master, 4);                // soft return
+    tone(a, u, 170, 120, 0.04, 0.18, 'sine', master);
   }
 
   // ---- drawing
@@ -90,7 +91,7 @@
 
   var last = 0;
   window.TotoType = {
-    __v: '1.0',
+    __v: '1.1',
     // press every mark (or one) on the page; one click sound even with several marks
     press: function (el) {
       var now = Date.now(); if (now - last < 120) return; last = now;
